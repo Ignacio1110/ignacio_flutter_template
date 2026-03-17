@@ -1,0 +1,19 @@
+{
+  "app_name": "My App",
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "no_data": "No data"
+  },
+  "example_page": {
+    "title": "Example Page",
+    "welcome": "Welcome to My App"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "app_name": "My App",
+  "common": {
+    "ok": "確定",
+    "cancel": "取消",
+    "confirm": "確認",
+    "save": "儲存",
+    "delete": "刪除",
+    "edit": "編輯",
+    "loading": "載入中...",
+    "error": "發生錯誤",
+    "retry": "重試",
+    "no_data": "沒有資料"
+  },
+  "example_page": {
+    "title": "範例頁面",
+    "welcome": "歡迎使用 My App"
+  }
+}
